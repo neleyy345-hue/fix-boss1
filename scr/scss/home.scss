@@ -1,0 +1,89 @@
+
+.home {
+    width: 100%;
+    margin-top: 20px;
+    padding: 0px 0 190px 1px;
+    background-color: #f2f0f1;
+    background-image: url('../img/Rectangle 2 (4).png');
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: contain; 
+}
+
+.home-block {
+    max-width: 596px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    
+}
+
+.home-block__title {
+    color: #000000;
+    font-size: 64px;
+    line-height: 64px;
+    font-family: 'Integral CF', sans-serif;
+    font-weight: 700;
+}
+
+.home-block__text {
+    max-width: 545px;
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 16px;
+    line-height: 22px;
+}
+
+.home-block__btn {
+    width: 210px;
+    height: 52px;
+    background-color: #000000;
+    border: none;
+    border-radius: 62px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.home-block__btn:hover {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+
+.home-stats {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-top: 16px;
+}
+
+.home-stats__item {
+    display: flex;
+    flex-direction: column;
+    padding-right: 32px;
+    border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.home-stats__item:last-child {
+    padding-right: 0;
+    border-right: none;
+}
+
+.home-stats__num {
+    color: #000000;
+    font-family: Satoshi;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-stats__label {
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 16px;
+    line-height: 22px;
+    font-family: Satoshi;
+
+}
+

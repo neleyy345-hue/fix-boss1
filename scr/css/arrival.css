@@ -1,0 +1,20 @@
+.arrival_title {
+  color: #000000;
+  font-size: 48px;
+  font-family: Integral CF;
+  font-weight: 700;
+  text-align: center;
+  padding: 72px;
+}
+
+.arrival-blocks {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.arrival-block {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}

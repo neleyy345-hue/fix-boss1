@@ -1,0 +1,87 @@
+.selling {
+    width: 100%;
+}
+
+.container {}
+
+.selling_title {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 55px;
+    color: #000000;
+
+
+    font-size: 48px;
+    font-family: Integral CF;
+    font-weight: 700;
+}
+
+.selling-blocks {
+    width: 95%;
+    display: flex;
+    gap: 20px;
+}
+
+.selling-block {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.selling-block__img {
+    width: 295px;
+}
+
+.selling-block__title {
+    color: #000000;
+
+    font-size: 19px;
+    font-family: Satoshi;
+    font-weight: 700;
+
+}
+
+.selling-block__star {
+    width: 150px;
+
+}
+
+.selling-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.selling-item__num {
+    color: #000000;
+
+    font-size: 24px;
+    font-family: Satoshi;
+    font-weight: 700;
+}
+
+.selling-item__grey {
+
+
+    font-size: 24px;
+    font-family: Satoshi;
+    font-weight: 700;
+}
+
+.selling-item__action {}
+
+.selling_btn{
+       width: 218px;
+    height: 52px;
+    border-radius:62px;
+    margin-top: 100px;
+    margin-left: 40%;
+    color:#000000;
+    border: none;
+
+font-size:16px;
+font-family:Satoshi;
+font-weight:500;
+cursor: pointer;
+   
+}

@@ -1,0 +1,20 @@
+
+.brend {
+    width: 100%;
+    background-color: #000000;
+    padding: 57px 0;
+}
+
+.brend-block {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.brend-block__img {
+    height: 32px;
+    width: auto;
+    display: block;
+}

@@ -1,0 +1,87 @@
+.happy {
+  margin-top: 93px;
+}
+
+.happy-our {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  gap: 10px;
+}
+
+.happy-our__title {
+  color: #000000;
+  font-size: 48px;
+  font-family: "Integral CF";
+  font-weight: 700;
+}
+
+.happy-our__controls {
+  display: flex;
+  gap: 12px;
+}
+
+.happy-our__btn,
+.happy-our__next {
+  border: none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.happy-slider-window {
+  overflow: hidden;
+  width: 100%;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.happy-blocks {
+  display: flex;
+  gap: 30px;
+  transition: transform 0.4s ease;
+  will-change: transform;
+  
+}
+
+.happy-block {
+  flex: 0 0 400px;
+  min-height: 240px;
+  border: 1px solid #e5e5e5;
+  padding: 28px 32px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.happy-block__author {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.happy-block__title {
+  color: #000000;
+  font-size: 20px;
+  font-family: "Satoshi", sans-serif;
+  font-weight: 700;
+  margin: 0;
+}
+
+.happy-block__check {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.happy-block__text {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 16px;
+  font-family: "Satoshi", sans-serif;
+  margin: 0;
+}
